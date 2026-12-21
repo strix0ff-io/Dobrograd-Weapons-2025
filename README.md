@@ -26,12 +26,3 @@
 ---
 
 If you encounter any issues with the addon, feel free to DM me on Discord (`strix0ff`) or leave a comment on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3624397500).
-
----
-
-<details>
-<summary><b>Tags</b></summary>
-
-dbg, dobrograd, weapons, view, guns, gun, pack, дбг, доброград, ганпак, оружие
-
-</details>

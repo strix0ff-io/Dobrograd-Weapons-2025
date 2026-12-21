@@ -26,12 +26,3 @@
 ---
 
 Если у вас возникли проблемы с аддоном, напишите мне в личные сообщения в Discord (`strix0ff`) или оставьте комментарий на [странице в Мастерской](https://steamcommunity.com/sharedfiles/filedetails/?id=3624397500).
-
----
-
-<details>
-<summary><b>Теги</b></summary>
-
-dbg, dobrograd, weapons, view, guns, gun, pack, дбг, доброград, ганпак, оружие
-
-</details>
